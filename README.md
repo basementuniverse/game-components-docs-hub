@@ -139,7 +139,7 @@ A component for generating procedural noise.
 
 * [README](https://github.com/basementuniverse/noise-generator/blob/master/README.md)
 * [NPM](https://www.npmjs.com/package/@basementuniverse/noise-generator)
-* [examples](https://basementuniverse.github.io/noise-generator/examples/)
+* [examples](https://github.com/basementuniverse/noise-generator/tree/master/examples)
 * [editor](https://basementuniverse.github.io/noise-generator/editor/)
 
 ### [Particles 2d](https://github.com/basementuniverse/particles-2d)
