@@ -211,6 +211,14 @@ A component for managing the visible area of a game world divided up into chunks
 * [NPM](https://www.npmjs.com/package/@basementuniverse/view-port)
 * [example](https://basementuniverse.github.io/view-port/example/example.html)
 
+### [World 2d](https://github.com/basementuniverse/world-2d)
+
+Lighting and shadows in 2.5d.
+
+* [README](https://github.com/basementuniverse/world-2d/blob/master/README.md)
+* [try it out](https://basementuniverse.github.io/world-2d/)
+    * Click "Import state from JSON" and paste in the contents of [this JSON file](https://github.com/basementuniverse/world-2d/blob/master/samples/sample-scene-1.json)
+
 ## Experiments and other miscellaneous stuff
 
 ### [E2 - Editor Elements](https://github.com/basementuniverse/e2)
@@ -238,14 +246,6 @@ A canvas-based graph builder and editor.
 * [README](https://github.com/basementuniverse/graph-builder/blob/master/README.md)
 * [NPM](https://www.npmjs.com/package/@basementuniverse/graph-builder)
 * [demo](https://basementuniverse.github.io/graph-builder/demo.html)
-
-### [Lighting 2d](https://github.com/basementuniverse/lighting-2d)
-
-Lighting and shadows in 2.5d.
-
-* [README](https://github.com/basementuniverse/lighting-2d/blob/master/README.md)
-* [try it out](https://basementuniverse.github.io/lighting-2d/)
-    * Click "Import state from JSON" and paste in the contents of [this JSON file](https://github.com/basementuniverse/lighting-2d/blob/master/samples/sample-scene-1.json)
 
 ### [Game Example](https://github.com/basementuniverse/game-example)
 
